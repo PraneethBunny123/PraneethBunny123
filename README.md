@@ -5,11 +5,11 @@
 <h1 align="center">Hi, I'm Praneeth</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> • React • Node • AWS
+  <b>AI Systems Full-Stack Developer</b> • RAG • MCP • Python/FastAPI • React • Node/Java • AWS
 </p>
 
 <p align="center">
-I build scalable web applications, dashboards, and cloud-backed systems.<br/>
+I build scalable AI System applications, dashboards, and cloud-backed API systems.<br/>
 ⚡ Fun fact: <b>I build software by day… and I’m Batman by night 🦇</b>
 </p>
 
@@ -19,12 +19,22 @@ I build scalable web applications, dashboards, and cloud-backed systems.<br/>
 
 | | |
 |---|---|
-| 🤝 **Collaborating on** | Frontend & Full-Stack projects |
+| 🤝 **Collaborating on** | AI Full-Stack projects |
 | 📫 **Reach me at** | gpraneeth.dev39@gmail.com |
 
 ---
 
 ## 🦇 Bat-Gadgets from Hidden Leaf
+
+### 🤖 Generative AI & AI Engineering
+![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-5A67D8?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ### 🚀 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)

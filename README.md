@@ -20,7 +20,7 @@ I build scalable AI System applications, dashboards, and cloud-backed API system
 | | |
 |---|---|
 | 🤝 **Collaborating on** | AI Full-Stack projects |
-| 📫 **Reach me at** | gpraneeth.dev39@gmail.com |
+| 📫 **Reach me at** | pradev39@gmail.com |
 
 ---
 
